@@ -458,5 +458,15 @@
     "example_af": "Ons gaan vanmiddag by die strand swem, want dit is so warm.",
     "example_en": "We are going to swim at the beach this afternoon, because it is so hot.",
     "note": "The past tense is 'het geswem' (Ek het gister geswem – I swam yesterday); a 'swembad' is a swimming pool."
+  },
+  {
+    "date": "2026-11-30",
+    "word": "skoonmaak",
+    "type_af": "werkwoord",
+    "type_en": "verb",
+    "meaning": "To clean or tidy something.",
+    "example_af": "Ons moet die huis skoonmaak voordat die gaste kom.",
+    "example_en": "We must clean the house before the guests come.",
+    "note": "It is a separable verb: you say \"Ek maak die kombuis skoon\" (I clean the kitchen)."
   }
 ]
