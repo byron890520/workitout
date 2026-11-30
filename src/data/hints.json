@@ -320,5 +320,12 @@
     "answer": "PEONY",
     "clue": "A big, frilly garden flower with layers of soft petals, often seen in wedding bouquets.",
     "number": 1989
+  },
+  {
+    "game": "wordle",
+    "date": "2026-11-30",
+    "answer": "WORTH",
+    "clue": "The value of something, like how much a well-kept old bakkie might fetch if you sold it to a neighbour.",
+    "number": 1990
   }
 ]
