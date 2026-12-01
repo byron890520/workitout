@@ -327,5 +327,12 @@
     "answer": "WORTH",
     "clue": "The value of something, like how much a well-kept old bakkie might fetch if you sold it to a neighbour.",
     "number": 1990
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-01",
+    "answer": "SAUCE",
+    "clue": "Something you pour over your food for extra flavour, like a splash of monkey gland on a braai chop.",
+    "number": 1991
   }
 ]
