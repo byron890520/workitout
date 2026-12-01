@@ -423,3 +423,5 @@ body.embed .peek{display:none}
 .salary-table td:first-child a{font-weight:700}
 .salary-table>p.hint{margin:0 18px 16px}
 .salary-table th,.salary-table td{padding:10px}
+.sources{font-size:.85rem;color:var(--muted);margin-bottom:4px}
+.sources a{color:inherit;text-decoration:underline;text-underline-offset:2px}

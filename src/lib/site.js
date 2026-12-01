@@ -57,3 +57,18 @@ export function toolSchema(name, path, desc, category = "FinanceApplication") {
     areaServed: { "@type": "Country", name: "South Africa" },
   };
 }
+
+// Official sources shown on each tax page, so readers (and Google) can check the figures against SARS.
+const S = "https://www.sars.gov.za";
+const TAX = ["SARS: Rates of tax for individuals", `${S}/tax-rates/income-tax/rates-of-tax-for-individuals/`];
+const MED = ["SARS: Medical tax credit rates", `${S}/tax-rates/medical-tax-credit-rates/`];
+const UIF = ["SARS: Unemployment Insurance Fund", `${S}/types-of-tax/unemployment-insurance-fund/`];
+export const SOURCES = {
+  "salary-calculator": [TAX, MED, UIF],
+  "net-to-gross-salary-calculator": [TAX, MED, UIF],
+  "hourly-rate-calculator": [TAX, UIF],
+  "tax-refund-calculator": [TAX, MED],
+  "retirement-annuity-calculator": [TAX],
+  "vat-calculator": [["SARS: Value-Added Tax", `${S}/tax-rates/value-added-tax/`]],
+  "transfer-duty-calculator": [["SARS: Transfer duty rates", `${S}/tax-rates/transfer-duty/`]],
+};
