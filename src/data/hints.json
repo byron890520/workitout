@@ -341,5 +341,12 @@
     "answer": "DORKY",
     "clue": "Describes someone endearingly uncool, like the uncle who wears socks with his sandals to the braai.",
     "number": 1992
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-03",
+    "answer": "RADAR",
+    "clue": "Bouncing radio waves help this system spot planes, ships and speeding cars on the N1.",
+    "number": 1993
   }
 ]
