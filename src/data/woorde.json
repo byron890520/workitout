@@ -488,5 +488,15 @@
     "example_af": "Ons het geluk gehad dat dit nie gereën het nie.",
     "example_en": "We were lucky that it didn't rain.",
     "note": "\"Baie geluk!\" is how you say \"Congratulations!\" or \"Happy birthday!\""
+  },
+  {
+    "date": "2026-12-03",
+    "word": "strand",
+    "type_af": "selfstandige naamwoord",
+    "type_en": "noun",
+    "meaning": "A beach; the sandy shore next to the sea.",
+    "example_af": "Ons gaan hierdie Desember elke oggend strand toe.",
+    "example_en": "We are going to the beach every morning this December.",
+    "note": "Say \"strand toe\" for \"to the beach\" – the direction word comes after the place."
   }
 ]
