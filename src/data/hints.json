@@ -369,5 +369,12 @@
     "answer": "RALLY",
     "clue": "Fans gathering to cheer, a long back-and-forth exchange in tennis, or a car race on dusty gravel roads through the Karoo.",
     "number": 1996
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-07",
+    "answer": "DIODE",
+    "clue": "A tiny electronic part that lets current flow one way only, like a one-way street for electricity in your inverter.",
+    "number": 1997
   }
 ]
