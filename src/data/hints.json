@@ -383,5 +383,12 @@
     "answer": "SMOKY",
     "clue": "Describes the air around a braai fire, or a hazy, grey-tinted flavour that lingers on grilled meat.",
     "number": 1998
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-09",
+    "answer": "QUIET",
+    "clue": "Describes a calm, hushed moment with hardly a sound, like a still Karoo night far from the city's noise.",
+    "number": 1999
   }
 ]
