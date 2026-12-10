@@ -390,5 +390,12 @@
     "answer": "QUIET",
     "clue": "Describes a calm, hushed moment with hardly a sound, like a still Karoo night far from the city's noise.",
     "number": 1999
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-10",
+    "answer": "SAPPY",
+    "clue": "Overly sweet and sentimental, like a gushy greeting card that makes your ouma reach for a tissue.",
+    "number": 2000
   }
 ]
