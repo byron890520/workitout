@@ -558,5 +558,15 @@
     "example_af": "Kan jy vir my 'n vuurhoutjie gee? Ek wil die kers aansteek.",
     "example_en": "Can you give me a match? I want to light the candle.",
     "note": "A box of matches is 'n boksie vuurhoutjies; the plural adds -s."
+  },
+  {
+    "date": "2026-12-10",
+    "word": "kampeer",
+    "type_af": "werkwoord",
+    "type_en": "verb",
+    "meaning": "To go camping, staying outdoors in a tent or caravan.",
+    "example_af": "Ons gaan hierdie Desember by die see kampeer.",
+    "example_en": "We are going camping at the sea this December.",
+    "note": "The past tense is 'het gekampeer', and a campsite is a 'kampeerterrein'."
   }
 ]
