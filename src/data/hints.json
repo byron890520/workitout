@@ -404,5 +404,12 @@
     "answer": "ZILCH",
     "clue": "Absolutely nothing at all – what's left in the biscuit tin after the kids have had a go.",
     "number": 2001
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-12",
+    "answer": "AGAVE",
+    "clue": "A spiky desert succulent whose sweet sap ends up as syrup or in tequila – a cousin of the aloes you see on the Karoo roadside.",
+    "number": 2002
   }
 ]
