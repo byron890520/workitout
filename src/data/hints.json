@@ -432,5 +432,12 @@
     "answer": "AFIRE",
     "clue": "Describes something burning brightly, like a Karoo sky at sunset or a braai that has really caught.",
     "number": 2005
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-16",
+    "answer": "LAYUP",
+    "clue": "An easy, close-range shot in basketball, or any task so simple it's practically handed to you on a plate.",
+    "number": 2006
   }
 ]
