@@ -628,5 +628,15 @@
     "example_af": "Ons het die braai by die see baie geniet.",
     "example_en": "We really enjoyed the braai at the seaside.",
     "note": "A very common way to say goodbye is \"Geniet die dag!\" (Enjoy the day!)"
+  },
+  {
+    "date": "2026-12-17",
+    "word": "swembad",
+    "type_af": "selfstandige naamwoord",
+    "type_en": "noun",
+    "meaning": "A swimming pool.",
+    "example_af": "Die kinders speel die hele middag in die swembad.",
+    "example_en": "The children play in the swimming pool all afternoon.",
+    "note": "It comes from \"swem\" (swim) + \"bad\" (bath); the plural is \"swembaddens\"."
   }
 ]
