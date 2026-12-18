@@ -446,5 +446,12 @@
     "answer": "VROOM",
     "clue": "The noise an engine makes when someone revs it hard, like a bakkie pulling away from a robot in a hurry.",
     "number": 2007
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-18",
+    "answer": "TREAD",
+    "clue": "To walk or step on something, like the worn path your feet press into the grass on the way to the braai.",
+    "number": 2008
   }
 ]
