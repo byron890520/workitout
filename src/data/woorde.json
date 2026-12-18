@@ -638,5 +638,15 @@
     "example_af": "Die kinders speel die hele middag in die swembad.",
     "example_en": "The children play in the swimming pool all afternoon.",
     "note": "It comes from \"swem\" (swim) + \"bad\" (bath); the plural is \"swembaddens\"."
+  },
+  {
+    "date": "2026-12-18",
+    "word": "sonsondergang",
+    "type_af": "selfstandige naamwoord",
+    "type_en": "noun",
+    "meaning": "The time in the evening when the sun goes down; sunset.",
+    "example_af": "Ons het op die stoep gesit en na die pragtige sonsondergang gekyk.",
+    "example_en": "We sat on the stoep and watched the beautiful sunset.",
+    "note": "The opposite is sonsopkoms (sunrise); both are built from son (sun)."
   }
 ]
