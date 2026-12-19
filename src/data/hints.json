@@ -453,5 +453,12 @@
     "answer": "TREAD",
     "clue": "To walk or step on something, like the worn path your feet press into the grass on the way to the braai.",
     "number": 2008
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-19",
+    "answer": "STUCK",
+    "clue": "Unable to move or make any progress, like a bakkie bogged down in thick mud.",
+    "number": 2009
   }
 ]
