@@ -460,5 +460,12 @@
     "answer": "STUCK",
     "clue": "Unable to move or make any progress, like a bakkie bogged down in thick mud.",
     "number": 2009
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-20",
+    "answer": "NEXUS",
+    "clue": "The central point where many threads, roads or ideas meet – think of Joburg as the busy hub of the country.",
+    "number": 2010
   }
 ]
