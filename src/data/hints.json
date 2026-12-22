@@ -474,5 +474,12 @@
     "answer": "FLUSH",
     "clue": "What your cheeks do when someone praises your braai skills, and also how a shelf sits when it's perfectly level with the wall.",
     "number": 2011
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-22",
+    "answer": "DOZEN",
+    "clue": "A set of twelve, like the eggs in a carton you grab at the corner shop.",
+    "number": 2012
   }
 ]
