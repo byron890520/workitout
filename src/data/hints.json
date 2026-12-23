@@ -481,5 +481,12 @@
     "answer": "DOZEN",
     "clue": "A set of twelve, like the eggs in a carton you grab at the corner shop.",
     "number": 2012
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-23",
+    "answer": "HEDGE",
+    "clue": "A living green fence of closely planted bushes, like the neatly clipped one around a Joburg garden.",
+    "number": 2013
   }
 ]
