@@ -495,5 +495,12 @@
     "answer": "ABODE",
     "clue": "The place someone calls home, whether it's a Sandton flat or a farmhouse in the Karoo.",
     "number": 2014
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-25",
+    "answer": "SWIFT",
+    "clue": "Quick as a springbok bolting across the veld – and also the name of a little bird that hardly ever lands.",
+    "number": 2015
   }
 ]
