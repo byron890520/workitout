@@ -509,5 +509,12 @@
     "answer": "REACT",
     "clue": "To respond to something that happens, like leaping off the couch when the Boks score a try.",
     "number": 2016
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-27",
+    "answer": "GUILT",
+    "clue": "That heavy feeling after you quietly polish off the last koeksister without offering it to anyone else.",
+    "number": 2017
   }
 ]
