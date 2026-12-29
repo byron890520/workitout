@@ -523,5 +523,12 @@
     "answer": "SLEET",
     "clue": "Icy pellets of half-frozen rain, the kind you'd hardly ever see falling on a Durban December beach.",
     "number": 2018
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-29",
+    "answer": "IMPLY",
+    "clue": "To suggest something without saying it straight out, like hinting it's someone else's turn to bring the boerewors.",
+    "number": 2019
   }
 ]
