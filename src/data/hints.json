@@ -530,5 +530,12 @@
     "answer": "IMPLY",
     "clue": "To suggest something without saying it straight out, like hinting it's someone else's turn to bring the boerewors.",
     "number": 2019
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-30",
+    "answer": "TIMID",
+    "clue": "Describes someone shy and easily startled, who'd rather hide behind the braai than make a speech.",
+    "number": 2020
   }
 ]
