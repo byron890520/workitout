@@ -758,5 +758,15 @@
     "example_af": "Die klein hondjie is so oulik!",
     "example_en": "The little puppy is so cute!",
     "note": "Before a noun it becomes oulike, as in 'n oulike rokkie (a cute little dress)."
+  },
+  {
+    "date": "2026-12-30",
+    "word": "vuurwerk",
+    "type_af": "selfstandige naamwoord",
+    "type_en": "noun",
+    "meaning": "Fireworks: colourful explosions lit in the sky to celebrate an occasion.",
+    "example_af": "Ons gaan môreaand op die strand na die vuurwerk kyk.",
+    "example_en": "We are going to watch the fireworks on the beach tomorrow evening.",
+    "note": "Vuurwerk is usually used without a plural, just like 'fireworks' in English."
   }
 ]
