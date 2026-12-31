@@ -537,5 +537,12 @@
     "answer": "TIMID",
     "clue": "Describes someone shy and easily startled, who'd rather hide behind the braai than make a speech.",
     "number": 2020
+  },
+  {
+    "game": "wordle",
+    "date": "2026-12-31",
+    "answer": "SHINY",
+    "clue": "Describes something polished and gleaming, like a new rand coin catching the summer sun or fireworks sparkling at midnight.",
+    "number": 2021
   }
 ]
