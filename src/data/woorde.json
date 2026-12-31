@@ -768,5 +768,15 @@
     "example_af": "Ons gaan môreaand op die strand na die vuurwerk kyk.",
     "example_en": "We are going to watch the fireworks on the beach tomorrow evening.",
     "note": "Vuurwerk is usually used without a plural, just like 'fireworks' in English."
+  },
+  {
+    "date": "2026-12-31",
+    "word": "oujaarsaand",
+    "type_af": "selfstandige naamwoord",
+    "type_en": "noun",
+    "meaning": "New Year's Eve, the last evening of the year (31 December).",
+    "example_af": "Ons kyk elke jaar op oujaarsaand na die vuurwerk.",
+    "example_en": "Every year on New Year's Eve we watch the fireworks.",
+    "note": "Literally 'old year's evening'; the next day is Nuwejaarsdag (New Year's Day)."
   }
 ]
