@@ -778,5 +778,15 @@
     "example_af": "Ons kyk elke jaar op oujaarsaand na die vuurwerk.",
     "example_en": "Every year on New Year's Eve we watch the fireworks.",
     "note": "Literally 'old year's evening'; the next day is Nuwejaarsdag (New Year's Day)."
+  },
+  {
+    "date": "2027-01-01",
+    "word": "gelukkige nuwejaar",
+    "type_af": "uitdrukking",
+    "type_en": "expression",
+    "meaning": "Happy New Year, the greeting people use on and around 1 January.",
+    "example_af": "Ons het om middernag vir almal gelukkige Nuwejaar gesê.",
+    "example_en": "At midnight we wished everyone a happy New Year.",
+    "note": "Write Nuwejaar with a capital N; the day itself is Nuwejaarsdag."
   }
 ]
