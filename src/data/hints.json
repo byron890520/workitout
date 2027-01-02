@@ -551,5 +551,12 @@
     "answer": "LYRIC",
     "clue": "The words of a song, the bit everyone belts out together when a favourite comes on at the braai.",
     "number": 2022
+  },
+  {
+    "game": "wordle",
+    "date": "2027-01-02",
+    "answer": "CORPS",
+    "clue": "A group of people trained to work as one unit, like cadets on parade or the press pack at a Springbok test.",
+    "number": 2023
   }
 ]
