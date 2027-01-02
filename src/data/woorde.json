@@ -788,5 +788,15 @@
     "example_af": "Ons het om middernag vir almal gelukkige Nuwejaar gesê.",
     "example_en": "At midnight we wished everyone a happy New Year.",
     "note": "Write Nuwejaar with a capital N; the day itself is Nuwejaarsdag."
+  },
+  {
+    "date": "2027-01-02",
+    "word": "tannie",
+    "type_af": "selfstandige naamwoord",
+    "type_en": "noun",
+    "meaning": "Aunt, also a friendly, respectful way to address or refer to an older woman.",
+    "example_af": "Tannie Marie bak elke Sondag 'n heerlike melktert.",
+    "example_en": "Auntie Marie bakes a delicious milk tart every Sunday.",
+    "note": "Children often call any older woman tannie as a sign of respect; the male form is oom."
   }
 ]
